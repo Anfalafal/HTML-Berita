@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Inconsolata", monospace;
+        }
+
+        section {
+            max-width: 600px;
+            padding: 50px;
+            background-color: azure;
+            position: relative;
+        }
+
+        .flex {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .line {
+            border: 1px solid red;
+            width: 50px;
+            transform: rotate(-90deg);
+            position: absolute;
+            left: 2px;
+            top: 175px;
+        }
+
+        .rotate {
+            transform: rotate(-90deg);
+            color: red;
+            position: absolute;
+            left: -10px;
+            top: 82px;
+        }
+
+        .flex-line {
+            display: flex;
+            align-items: center;
+        }
+
+        .thick-1 {
+            width: 480px;
+            border: 3px solid red;
+        }
+
+        .thin-1{
+            width: 120px;
+            border: 1px solid black;
+        }
+        .thick-2 {
+            width: 540px;
+            border: 3px solid red;
+        }
+
+        .thin-2{
+            width: 60px;
+            border: 1px solid black;
+        }
+        .thick-3 {
+            width: 360px;
+            border: 3px solid red;
+        }
+
+        .thin-3{
+            width: 240px;
+            border: 1px solid black;
+        }
+
+    
+
+    </style>
+</head>
+<body>
+    <section>
+        <div class="line"></div>
+        <p class="rotate">my skills</p>
+        <p><strong>What my design skills included</strong></p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Est numquam culpa et, ratione voluptate voluptates ea molestias illum exercitationem cum!</p>
+        <div class="flex">
+            <p><strong>PHOTOSHOP</strong></p>
+            <p>80%</p>
+        </div>
+        <div class="flex-line">
+            <div class="thick-1"></div><div class="thin-1"></div>
+        </div>
+        <div class="flex">
+            <p><strong>ILLUSTRATOR</strong></p>
+            <p>90%</p>
+        </div>
+                <div class="flex-line">
+            <div class="thick-2"></div><div class="thin-2"></div>
+        </div>
+        <div class="flex">
+            <p><strong>SKETCH</strong></p>
+            <p>60%</p>
+        </div>
+                <div class="flex-line">
+            <div class="thick-3"></div><div class="thin-3"></div>
+        </div>
+    </section>
+</body>
+</html>
