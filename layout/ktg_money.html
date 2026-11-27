@@ -1,137 +1,61 @@
-<html>
-    <head>
-        <style>
-            * {
-                box-sizing: border-box;
-                padding: 0;
-                margin: 0;
-                font-family: "Monsterrat", sans-serif;
-            }
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money - The Daily News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="../index.html">The Daily News</a>
+            <nav class="site-nav">
+                <a href="../index.html">HOME</a>
+                <a href="../layout/ktg_nasional.html">NASIONAL</a>
+                <a href="../layout/ktg_money.html" aria-current="page">MONEY</a>
+                <a href="../layout/ktg_health.html">HEALTH</a>
+                <a href="../layout/ktg_edukasi.html">EDUKASI</a>
+            </nav>
+        </div>
+    </header>
 
-            
-            .article-thumbnail {
-                width: 500px;
-            }
-
-            .flex-control {
-                display: flex;
-                flex-direction: column;
-                /* align-items: center; */
-                justify-content: center;
-                gap: 30px;
-            }
-
-
-            article {
-                position: relative;
-            }
-
-            article h3 {
-                background-color: #71BBB2;
-                padding: 0px 0px 0px 20px;
-                font-size: 38px;
-                width: 32ch;
-                position: absolute;
-                transform: translate(0, 0);
-                left: 500px;
-                top: 0%;
-            }
-
-            article > i {
-                color: #EFE9D5;
-                position: absolute;
-                transform: translate(0, 0);
-                left: 500px;
-                top: 41%;
-            }
-
-            article > i a {
-                color:#fbff00 ;
-                font-style: normal;
-                font-weight: bold;
-            }
-
-            article a {
-                text-decoration: none;
-                color: black
-            }
-
-            header h1 {
-                text-align: center;
-                color: #EFE9D5;
-                background-color: #2e564f;
-                padding: 20px 0;
-                margin-block-start: 20px;
-                margin-block-end: 20px;
-            }
-
-            main {
-                margin-block-start: 30px;
-                margin-block-end: 30px;
-            }
-        </style>
-
-        <!-- Getting Moonsterrat -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    </head>
-    <body style="background-color: #497D74;">
-        <header>
-            <h1>MONEY</h1>
-        </header>
-        <main>
-            <div class="flex-control">
-                <div class="container-article">
-                    <article>
-                        <img src="../images/money-1.jpg" class="article-thumbnail">
-                        <h3>
-                            <a href="../berita/money/ber_1.html">
-                                Tencent Beli Saham SM Entertainment Senilai Rp 2,88 Triliun
-                            </a>
-                        </h3>
-                        <i>
-                            <a href="https://money.kompas.com/read/2025/05/29/143231026/tencent-beli-saham-sm-entertainment-senilai-rp-288-triliun?page=1" target="_blank">
-                                Kompas.com
-                            </a>
-                             - 29/05/2025, 14:37 WIB
-                        </i>
-                    </article>
+    <main>
+        <h1 class="category-title">MONEY</h1>
+        <div class="story-list">
+            <article class="story row">
+                <a class="story-link" href="../berita/money/ber_1.html" tabindex="-1" aria-hidden="true">
+                    <img src="../images/money-1.jpg" alt="" width="750" height="500">
+                </a>
+                <div>
+                    <a class="story-link" href="../berita/money/ber_1.html"><h2>Tencent Beli Saham SM Entertainment Senilai Rp 2,88 Triliun</h2></a>
+                    <p class="meta"><a href="https://money.kompas.com/read/2025/05/29/143231026/tencent-beli-saham-sm-entertainment-senilai-rp-288-triliun?page=1" target="_blank" rel="noopener">Kompas.com</a> - 29/05/2025, 14:37 WIB</p>
                 </div>
-                <div class="container-article">
-                    <article>
-                        <img src="../images/money-2.jpg" class="article-thumbnail">
-                        <h3>
-                            <a href="../berita/money/ber_2.html">
-                                Harga Emas Antam Hari Ini Anjlok Rp 21.000, Simak Rincian Lengkap 29 Mei 2025
-                            </a>
-                        </h3>
-                        <i>
-                            <a href="https://money.kompas.com/read/2025/05/29/143400226/harga-emas-antam-hari-ini-anjlok-rp-21.000-simak-rincian-lengkap-29-mei-2025" target="_blank">
-                                Kompas.com
-                            </a>
-                             - 29/05/2025, 14:34 WIB
-                        </i>
-                    </article>
+            </article>
+            <article class="story row">
+                <a class="story-link" href="../berita/money/ber_2.html" tabindex="-1" aria-hidden="true">
+                    <img src="../images/money-2.jpg" alt="" width="750" height="500">
+                </a>
+                <div>
+                    <a class="story-link" href="../berita/money/ber_2.html"><h2>Harga Emas Antam Hari Ini Anjlok Rp 21.000, Simak Rincian Lengkap 29 Mei 2025</h2></a>
+                    <p class="meta"><a href="https://money.kompas.com/read/2025/05/29/143400226/harga-emas-antam-hari-ini-anjlok-rp-21.000-simak-rincian-lengkap-29-mei-2025" target="_blank" rel="noopener">Kompas.com</a> - 29/05/2025, 14:34 WIB</p>
                 </div>
-                <div class="container-article">
-                    <article>
-                        <img src="../images/money-3.png" class="article-thumbnail">
-                        <h3>
-                            <a href="../berita/money/ber_3.html">
-                                Pengadilan Perdagangan AS Blokir Tarif Trump, Sebut Presiden Melampaui Wewenangnya
-                            </a>
-                        </h3>
-                        <i>
-                            <a href="https://money.kompas.com/read/2025/05/29/141313526/pengadilan-perdagangan-as-blokir-tarif-trump-sebut-presiden-melampaui?page=1" target="_blank">
-                                Kompas.com
-                            </a>
-                             - 29/05/2025, 14:13 WIB
-                        </i>
-                    </article>
+            </article>
+            <article class="story row">
+                <a class="story-link" href="../berita/money/ber_3.html" tabindex="-1" aria-hidden="true">
+                    <img src="../images/money-3.png" alt="" width="750" height="500">
+                </a>
+                <div>
+                    <a class="story-link" href="../berita/money/ber_3.html"><h2>Pengadilan Perdagangan AS Blokir Tarif Trump, Sebut Presiden Melampaui Wewenangnya</h2></a>
+                    <p class="meta"><a href="https://money.kompas.com/read/2025/05/29/141313526/pengadilan-perdagangan-as-blokir-tarif-trump-sebut-presiden-melampaui?page=1" target="_blank" rel="noopener">Kompas.com</a> - 29/05/2025, 14:13 WIB</p>
                 </div>
-            </div>
-        </main>
-    </body>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">The Daily News Inc.</footer>
+</body>
 </html>

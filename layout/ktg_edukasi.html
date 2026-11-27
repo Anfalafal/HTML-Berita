@@ -1,138 +1,61 @@
-<html>
-    <head>
-        <style>
-            * {
-                box-sizing: border-box;
-                padding: 0;
-                margin: 0;
-                font-family: "Monsterrat", sans-serif;
-            }
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi - The Daily News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="../index.html">The Daily News</a>
+            <nav class="site-nav">
+                <a href="../index.html">HOME</a>
+                <a href="../layout/ktg_nasional.html">NASIONAL</a>
+                <a href="../layout/ktg_money.html">MONEY</a>
+                <a href="../layout/ktg_health.html">HEALTH</a>
+                <a href="../layout/ktg_edukasi.html" aria-current="page">EDUKASI</a>
+            </nav>
+        </div>
+    </header>
 
-            
-            .article-thumbnail {
-                width: 500px;
-            }
-
-            .flex-control {
-                display: flex;
-                flex-direction: column;
-                /* align-items: center; */
-                justify-content: center;
-                gap: 30px;
-            }
-
-
-            article {
-                position: relative;
-            }
-
-            article h3 {
-                background-color: #71BBB2;
-                padding: 0px 0px 0px 20px;
-                font-size: 38px;
-                width: 32ch;
-                position: absolute;
-                transform: translate(0, 0);
-                left: 500px;
-                top: 0%;
-            }
-
-            article > i {
-                color: #EFE9D5;
-                position: absolute;
-                transform: translate(0, 0);
-                left: 500px;
-                top: 28%;
-            }
-
-            article > i a {
-                color:#fbff00 ;
-                font-style: normal;
-                font-weight: bold;
-            }
-
-            article a {
-                text-decoration: none;
-                color: black
-            }
-
-            header h1 {
-                text-align: center;
-                color: #EFE9D5;
-                background-color: #2e564f;
-                padding: 20px 0;
-                margin-block-start: 20px;
-                margin-block-end: 20px;
-            }
-
-            main {
-                margin-block-start: 30px;
-                margin-block-end: 30px;
-            }
-            
-        </style>
-
-        <!-- Getting Moonsterrat -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    </head>
-    <body style="background-color: #497D74;">
-        <header>
-            <h1>EDUKASI</h1>
-        </header>
-        <main>
-            <div class="flex-control">
-                <div class="container-article">
-                    <article>
-                        <img src="../images/edukasi-1.jpg" class="article-thumbnail">
-                        <h3>
-                            <a href="../berita/edukasi/ber_1.html">
-                                MK Putuskan Pendidikan Dasar Gratis, Apa Langkah Pemerintah?
-                            </a>
-                        </h3>
-                        <i>
-                            <a href="https://www.kompas.com/edu/read/2025/05/29/101300271/mk-putuskan-pendidikan-dasar-gratis-apa-langkah-pemerintah-" target="_blank">
-                                Kompas.com
-                            </a>
-                             - 29/05/2025, 10:13 WIB
-                        </i>
-                    </article>
+    <main>
+        <h1 class="category-title">EDUKASI</h1>
+        <div class="story-list">
+            <article class="story row">
+                <a class="story-link" href="../berita/edukasi/ber_1.html" tabindex="-1" aria-hidden="true">
+                    <img src="../images/edukasi-1.jpg" alt="" width="750" height="500">
+                </a>
+                <div>
+                    <a class="story-link" href="../berita/edukasi/ber_1.html"><h2>MK Putuskan Pendidikan Dasar Gratis, Apa Langkah Pemerintah?</h2></a>
+                    <p class="meta"><a href="https://www.kompas.com/edu/read/2025/05/29/101300271/mk-putuskan-pendidikan-dasar-gratis-apa-langkah-pemerintah-" target="_blank" rel="noopener">Kompas.com</a> - 29/05/2025, 10:13 WIB</p>
                 </div>
-                <div class="container-article">
-                    <article>
-                        <img src="../images/edukasi-2.jpg" class="article-thumbnail">
-                        <h3>
-                            <a href="../berita/edukasi/ber_2.html">
-                                Putusan MK: Sekolah Swasta Bukan Lagi Anak Tiri Negara
-                            </a>
-                        </h3>
-                        <i>
-                            <a href="https://www.kompas.com/edu/read/2025/05/29/092723971/putusan-mk-sekolah-swasta-bukan-lagi-anak-tiri-negara" target="_blank">
-                                Kompas.com
-                            </a>
-                             - 29/05/2025, 09:27 WIB
-                        </i>
-                    </article>
+            </article>
+            <article class="story row">
+                <a class="story-link" href="../berita/edukasi/ber_2.html" tabindex="-1" aria-hidden="true">
+                    <img src="../images/edukasi-2.jpg" alt="" width="750" height="500">
+                </a>
+                <div>
+                    <a class="story-link" href="../berita/edukasi/ber_2.html"><h2>Putusan MK: Sekolah Swasta Bukan Lagi Anak Tiri Negara</h2></a>
+                    <p class="meta"><a href="https://www.kompas.com/edu/read/2025/05/29/092723971/putusan-mk-sekolah-swasta-bukan-lagi-anak-tiri-negara" target="_blank" rel="noopener">Kompas.com</a> - 29/05/2025, 09:27 WIB</p>
                 </div>
-                <div class="container-article">
-                    <article>
-                        <img src="../images/edukasi-3.jpeg" class="article-thumbnail">
-                        <h3>
-                            <a href="../berita/edukasi/ber_3.html">
-                                Pendaftar Program Barak Militer di Depok Membeludak
-                            </a>
-                        </h3>
-                        <i>
-                            <a href="https://www.kompas.com/edu/read/2025/05/28/183604071/pendaftar-program-barak-militer-di-depok-membeludak" target="_blank">
-                                Kompas.com
-                            </a>
-                             - 28/05/2025, 18:36 WIB
-                        </i>
-                    </article>
+            </article>
+            <article class="story row">
+                <a class="story-link" href="../berita/edukasi/ber_3.html" tabindex="-1" aria-hidden="true">
+                    <img src="../images/edukasi-3.jpeg" alt="" width="750" height="500">
+                </a>
+                <div>
+                    <a class="story-link" href="../berita/edukasi/ber_3.html"><h2>Pendaftar Program Barak Militer di Depok Membeludak</h2></a>
+                    <p class="meta"><a href="https://www.kompas.com/edu/read/2025/05/28/183604071/pendaftar-program-barak-militer-di-depok-membeludak" target="_blank" rel="noopener">Kompas.com</a> - 28/05/2025, 18:36 WIB</p>
                 </div>
-            </div>
-        </main>
-    </body>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">The Daily News Inc.</footer>
+</body>
 </html>

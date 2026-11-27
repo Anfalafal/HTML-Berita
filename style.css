@@ -1,117 +1,367 @@
+/* =========================================================
+   The Daily News - one stylesheet for every page
+   1. Colours and basics   2. Header and footer
+   3. Home page            4. Category pages
+   5. Article pages        6. Phones
+   ========================================================= */
+
+/* 1. Colours and basics ---------------------------------- */
+:root {
+    --navy: #27445D;
+    --teal: #497D74;
+    --teal-light: #71BBB2;
+    --teal-dark: #2e564f;
+    --cream: #EFE9D5;
+    --yellow: #FFE66D;
+    --ink: #10201d;
+}
+
 * {
-    /* Box sizing */
     box-sizing: border-box;
-    padding: 0;
     margin: 0;
-    font-family: "Lora", serif;
+    padding: 0;
 }
+
 body {
-    position: relative;
-    margin: 0; /*Good practice to always set margin to 0*/
-    background-color: #27445D;
-    color: #EFE9D5;
-}
-header {
-    background-color: #27445D;
-    position: relative;
-    border-bottom: 8px dashed white;
-}
-
-
-h1 {
-    width: fit-content;
-    font-size:60px;
-}
-
-/* Flexbox */
-.container-header {
+    min-height: 100vh;
     display: flex;
+    flex-direction: column;
+    background: var(--teal);
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    font-family: "Lora", serif;
+    line-height: 1.25;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--yellow);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--yellow);
+    outline-offset: 3px;
+}
+
+main {
+    flex: 1;               /* pushes the footer to the bottom */
     width: 100%;
-    justify-content: space-around;
+    max-width: 1100px;
+    margin-inline: auto;
+    padding: 32px 20px 48px;
+}
+
+/* 2. Header and footer ----------------------------------- */
+.site-header {
+    background: var(--navy);
+    color: var(--cream);
+    border-bottom: 8px dashed #fff;
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin-inline: auto;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     align-items: center;
-    padding: 16px 0px;
+    gap: 16px;
 }
 
-
-.flex a {
-    display: inline-block;
-    color: #EFE9D5;
+.logo {
+    font-family: "Lora", serif;
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    color: var(--cream);
     text-decoration: none;
-    background-color: #27445D;
-    border: 1 solid;
-    font-weight: 800;
-    font-size: 0.8em;
 }
 
-iframe {
-    margin-inline:auto;
-    border: none;
-    /* height: 5500px; */
-    height: 100vh;
-    /* height:auto; */
-    width:  100%;
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
 }
 
-footer {
-    border-top: 8px dashed white;
-    background-color: #27445D;
-    padding-block-start: 40px;
+.site-nav a {
+    color: var(--cream);
+    font-family: "Lora", serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    padding-block: 6px;
+    border-bottom: 3px solid transparent;
+}
 
-    font-size: 32px;
+.site-nav a:hover {
+    border-bottom-color: var(--teal-light);
+}
+
+/* the page (or category) you are currently in */
+.site-nav a[aria-current] {
+    border-bottom-color: var(--yellow);
+}
+
+.site-footer {
+    background: var(--navy);
+    color: var(--cream);
+    border-top: 8px dashed #fff;
+    padding: 32px 20px;
+    text-align: center;
+    font-family: "Lora", serif;
+    font-size: 1.5rem;
+}
+
+/* Shared by home and category pages */
+.story a.story-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.story a.story-link:hover h2,
+.story a.story-link:hover h3 {
+    text-decoration: underline;
+}
+
+.story img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.meta {
+    color: var(--cream);
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+.meta a {
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* 3. Home page ------------------------------------------- */
+.section-title {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    color: var(--cream);
+    border-bottom: 4px dashed var(--cream);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.section-title a {
+    font-size: 0.9rem;
+}
+
+.home-section + .home-section {
+    margin-top: 48px;
+}
+
+.top-stories {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.side-stories {
+    display: grid;
+    gap: 20px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: var(--navy);
+}
+
+.card .story-link {
+    flex: 1;
+}
+
+.card h3 {
+    padding: 14px 16px 8px;
+    font-size: 1.1rem;
+}
+
+.card .meta {
+    padding: 0 16px 14px;
+}
+
+.card.lead h3 {
+    font-size: 1.9rem;
+}
+
+/* the lead story stretches to match the two beside it */
+.card.lead .story-link {
+    display: flex;
+    flex-direction: column;
+}
+
+.card.lead img {
+    flex: 1;
+    min-height: 0;
+}
+
+.side-stories img {
+    aspect-ratio: 2 / 1;
+}
+
+/* 4. Category pages -------------------------------------- */
+.category-title {
+    background: var(--teal-dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 18px;
+    margin-bottom: 32px;
+}
+
+.story-list {
+    display: grid;
+    gap: 28px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: start;
+    background: var(--navy);
+}
+
+.row h2 {
+    background: var(--teal-light);
+    color: var(--ink);
+    padding: 16px 20px;
+    font-size: clamp(1.3rem, 3vw, 2rem);
+}
+
+.row .meta {
+    padding: 14px 20px;
+}
+
+/* 5. Article pages --------------------------------------- */
+.article {
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--cream);
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.article h1 {
+    font-size: clamp(1.7rem, 5vw, 2.4rem);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.article figure img {
+    width: 100%;
+}
+
+figcaption {
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    font-style: italic;
     text-align: center;
 }
 
-.footer-text {
-    position: relative;
-    bottom: 22;
+.byline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 20px;
+    background: #000;
+    padding: 10px 16px;
+    margin-block: 12px 0;
+    font-size: 0.9rem;
+    font-style: italic;
 }
 
-
-/* footer {
-    background-color: aqua;
-    width: 32px;
-    height:32px;
-
-    position: absolute;
-    bottom:10px;
-
+.byline a {
+    font-style: normal;
+    font-weight: 700;
 }
-footer {
-    position: relative;
 
-} */
-/* footer:hover {
-    animation-name: translate;
-    animation-duration: 1s;
-    animation-fill-mode: backwards;
-} */
+.article-body {
+    background: var(--navy);
+    padding: 28px 32px;
+    line-height: 1.8;
+}
 
-/* @keyframes translate {
-    0% {
-       left: 0px;
+.article-body > * + * {
+    margin-top: 20px;
+}
+
+.article-body h2 {
+    margin-top: 36px;
+    font-size: 1.4rem;
+}
+
+.article-body ul {
+    padding-left: 24px;
+}
+
+.article-body figure {
+    margin-inline: -32px;   /* photo goes edge to edge */
+}
+
+/* 6. Phones and small tablets ---------------------------- */
+@media (max-width: 760px) {
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
     }
-    100% {
-        left: 160px;
 
+    .site-nav {
+        justify-content: center;
+        gap: 4px 14px;
+    }
+
+    .site-nav a {
+        font-size: 0.8rem;
+    }
+
+    .top-stories,
+    .card-grid,
+    .row {
+        grid-template-columns: 1fr;
+    }
+
+    .card.lead h3 {
+        font-size: 1.4rem;
+    }
+
+    main {
+        padding-inline: 16px;
+    }
+
+    .article-body {
+        padding: 20px 18px;
+    }
+
+    .article-body figure {
+        margin-inline: -18px;
     }
 }
-
-Button hack*/
-/* input {
-    display: none;
-}
-
-label {
-    color:black;
-    background-color: antiquewhite;
-    width: 32px;
-    height: 32px;
-
-    position: relative;
-}
-
-#button1:checked + #footerID{
-    animation-name: translate;
-    animation-duration: 1s;
-    animation-fill-mode: forwards;
-} */

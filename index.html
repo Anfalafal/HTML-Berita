@@ -1,43 +1,140 @@
-<html>
-    <head>
-        <link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily News</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html">The Daily News</a>
+            <nav class="site-nav">
+                <a href="index.html" aria-current="page">HOME</a>
+                <a href="layout/ktg_nasional.html">NASIONAL</a>
+                <a href="layout/ktg_money.html">MONEY</a>
+                <a href="layout/ktg_health.html">HEALTH</a>
+                <a href="layout/ktg_edukasi.html">EDUKASI</a>
+            </nav>
+        </div>
+    </header>
 
-        <!-- Lora font from google fonts -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <header>
-            <div class="container-header">
-                <div class="header-right">
-                    <h1>The Daily News</h1>
-                </div>
-                <div>                    
-                    <nav class="flex">
-                        <a href="layout/beranda.html" target="frame">HOME</a>
-                        <a href="layout/ktg_nasional.html" target="frame">NASIONAL</a>
-                        <a href="layout/ktg_money.html" target="frame">MONEY</a>
-                        <a href="layout/ktg_health.html" target="frame">HEALTH</a>
-                        <a href="layout/ktg_edukasi.html" target="frame">EDUKASI</a>
-                    </nav>
+    <main>
+        <section class="home-section">
+            <h2 class="section-title">Berita Terbaru</h2>
+            <div class="top-stories">
+                <article class="story card lead">
+                    <a class="story-link" href="berita/money/ber_1.html">
+                        <img src="images/money-1.jpg" alt="" width="750" height="500">
+                        <h3>Tencent Beli Saham SM Entertainment Senilai Rp 2,88 Triliun</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 14:37 WIB</p>
+                </article>
+                <div class="side-stories">
+                <article class="story card">
+                    <a class="story-link" href="berita/money/ber_2.html">
+                        <img src="images/money-2.jpg" alt="" width="750" height="500">
+                        <h3>Harga Emas Antam Hari Ini Anjlok Rp 21.000, Simak Rincian Lengkap 29 Mei 2025</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 14:34 WIB</p>
+                </article>
+                <article class="story card">
+                    <a class="story-link" href="berita/money/ber_3.html">
+                        <img src="images/money-3.png" alt="" width="750" height="500">
+                        <h3>Pengadilan Perdagangan AS Blokir Tarif Trump, Sebut Presiden Melampaui Wewenangnya</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 14:13 WIB</p>
+                </article>
                 </div>
             </div>
-            
-        </header>
+        </section>
 
-        <main>
-            <div id="cont">
-                <iframe src="layout/beranda.html" name="frame"></iframe>
+        <section class="home-section">
+            <h2 class="section-title">Nasional <a href="layout/ktg_nasional.html">Semua berita Nasional</a></h2>
+            <div class="card-grid">
+                <article class="story card">
+                    <a class="story-link" href="berita/nasional/ber_1.html">
+                        <img src="images/nasional-1.jpg" alt="" width="750" height="500">
+                        <h3>Kasus Korupsi Izin TKA, KPK Buka Peluang Koordinasi dengan Imigrasi</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 13:07 WIB</p>
+                </article>
+                <article class="story card">
+                    <a class="story-link" href="berita/nasional/ber_2.html">
+                        <img src="images/nasional-2.jpeg" alt="" width="750" height="500">
+                        <h3>Petugas Haji Perempuan Masih Kurang, Sistem Rekrutmen Petugas Haji Akan Diubah</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 13:03 WIB</p>
+                </article>
+                <article class="story card">
+                    <a class="story-link" href="berita/nasional/ber_3.html">
+                        <img src="images/nasional-3.jpeg" alt="" width="750" height="500">
+                        <h3>Prabowo Siap Akui Israel Jika Palestina Merdeka, MUI: Bukti Anti-penjajahan</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 12:53 WIB</p>
+                </article>
             </div>
-        </main>
-<!-- 
-        <input type="checkbox" id="button1">
-        <label for="button1">Klik aku</label> -->
-        <footer id="footerID">
-            <div class="footer-text">
-                The Daily News Inc.
+        </section>
+
+        <section class="home-section">
+            <h2 class="section-title">Health <a href="layout/ktg_health.html">Semua berita Health</a></h2>
+            <div class="card-grid">
+                <article class="story card">
+                    <a class="story-link" href="berita/health/ber_1.html">
+                        <img src="images/health_1.jpg" alt="" width="750" height="500">
+                        <h3>Berapa Batas Aman Konsumsi Gula dan Garam? Ini Penjelasan Dokter</h3>
+                    </a>
+                    <p class="meta">28/05/2025, 22:00 WIB</p>
+                </article>
+                <article class="story card">
+                    <a class="story-link" href="berita/health/ber_2.html">
+                        <img src="images/health-2.jpeg" alt="" width="750" height="500">
+                        <h3>Gorengan, Garam, dan Gula, Tiga Hal yang Diam-diam Menyerang Jantung</h3>
+                    </a>
+                    <p class="meta">28/05/2025, 20:00 WIB</p>
+                </article>
+                <article class="story card">
+                    <a class="story-link" href="berita/health/ber_3.html">
+                        <img src="images/health-3.jpg" alt="" width="750" height="500">
+                        <h3>Saraf Terjepit Tak Pandang Usia, Ini Penyebab dan Cara Mencegahnya</h3>
+                    </a>
+                    <p class="meta">28/05/2025, 17:00 WIB</p>
+                </article>
             </div>
-        </footer>
-    </body>
+        </section>
+
+        <section class="home-section">
+            <h2 class="section-title">Edukasi <a href="layout/ktg_edukasi.html">Semua berita Edukasi</a></h2>
+            <div class="card-grid">
+                <article class="story card">
+                    <a class="story-link" href="berita/edukasi/ber_1.html">
+                        <img src="images/edukasi-1.jpg" alt="" width="750" height="500">
+                        <h3>MK Putuskan Pendidikan Dasar Gratis, Apa Langkah Pemerintah?</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 10:13 WIB</p>
+                </article>
+                <article class="story card">
+                    <a class="story-link" href="berita/edukasi/ber_2.html">
+                        <img src="images/edukasi-2.jpg" alt="" width="750" height="500">
+                        <h3>Putusan MK: Sekolah Swasta Bukan Lagi Anak Tiri Negara</h3>
+                    </a>
+                    <p class="meta">29/05/2025, 09:27 WIB</p>
+                </article>
+                <article class="story card">
+                    <a class="story-link" href="berita/edukasi/ber_3.html">
+                        <img src="images/edukasi-3.jpeg" alt="" width="750" height="500">
+                        <h3>Pendaftar Program Barak Militer di Depok Membeludak</h3>
+                    </a>
+                    <p class="meta">28/05/2025, 18:36 WIB</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">The Daily News Inc.</footer>
+</body>
 </html>
